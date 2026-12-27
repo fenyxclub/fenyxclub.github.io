@@ -570,3 +570,6 @@ html{overflow-x:clip}
   background:linear-gradient(180deg,rgba(74,139,255,.08),rgba(255,255,255,.012))}
 .card .scn.scn-post{padding:14px}
 .scn-shot{aspect-ratio:4/3.4}
+
+.scn img.scn-thumb{width:40px;height:40px;flex:0 0 auto;object-fit:cover;border-radius:9px}
+.scn-row{display:flex;align-items:center;gap:9px}
