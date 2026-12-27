@@ -351,3 +351,66 @@ section.hero{padding-top:8px}
 html body .fx-wa-float{background:var(--ink);color:#0a0a0b;border:1px solid rgba(255,255,255,.12);box-shadow:0 16px 40px -12px rgba(0,0,0,.85)}
 html body .fx-wa-float svg{color:#0a0a0b}
 html body .fx-wa-float:hover{background:#fff}
+
+/* ===== v3: identidade azul neon + profundidade ===== */
+:root{--glow:0 0 0 1px rgba(74,139,255,.28), 0 24px 70px -34px rgba(74,139,255,.65)}
+
+/* azul volta como assinatura: botoes, marcadores, detalhes */
+.cta{background:var(--brand);color:#06101f;border-color:transparent;
+  box-shadow:0 14px 44px -18px rgba(74,139,255,.75);transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s var(--ease)}
+.cta:hover{background:#6ba1ff;transform:translateY(-1px);box-shadow:0 20px 52px -18px rgba(74,139,255,.9)}
+.cta2{border-color:rgba(74,139,255,.45);color:var(--ink);transition:border-color .3s var(--ease),background .3s var(--ease),transform .35s var(--ease)}
+.cta2:hover{border-color:var(--brand);background:rgba(74,139,255,.10);transform:translateY(-1px)}
+.pill .dot{background:var(--brand);box-shadow:0 0 0 3px rgba(74,139,255,.18),0 0 14px rgba(74,139,255,.9)}
+.card{transition:transform .45s var(--ease),border-color .45s var(--ease),box-shadow .45s var(--ease)}
+.card:hover{transform:translateY(-3px);border-color:rgba(74,139,255,.40);box-shadow:var(--glow)}
+.card .ic{color:var(--brand);filter:drop-shadow(0 0 10px rgba(74,139,255,.55))}
+.step .n,.steps .n{color:var(--brand)}
+.final{border-color:rgba(74,139,255,.22);box-shadow:var(--glow)}
+em{color:#dbe7ff}
+
+/* profundidade no hero */
+.hero{position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;z-index:-1;left:-10%;right:-10%;top:-30%;height:78%;
+  background:radial-gradient(48% 52% at 26% 22%,rgba(74,139,255,.40),transparent 72%),
+             radial-gradient(40% 46% at 78% 8%,rgba(24,80,200,.35),transparent 70%);
+  filter:blur(18px);pointer-events:none}
+.hero-art .frame{border-color:rgba(74,139,255,.28);box-shadow:0 40px 100px -50px rgba(74,139,255,.8)}
+.hero-art img{filter:drop-shadow(0 24px 60px rgba(30,90,220,.45))}
+
+/* mockup do celular: azul neon no lugar do dourado */
+.ms-mark{background:linear-gradient(160deg,#4a8bff,#1d4ed8)!important;color:#06101f!important;box-shadow:0 8px 24px -10px rgba(74,139,255,.9)}
+.ms-kicker{color:#8fb8ff!important}
+.ms-cta{background:linear-gradient(180deg,#6ba1ff,#3b7dff)!important;color:#06101f!important;
+  box-shadow:0 16px 40px -18px rgba(74,139,255,.95)}
+.ms-facts span,.ms-facts .f{border-color:rgba(74,139,255,.30)!important}
+.ms-item-name b,.ms-item strong{color:#eaf1ff}
+.phone{transition:transform .7s var(--ease),box-shadow .7s var(--ease);box-shadow:0 50px 120px -60px rgba(74,139,255,.75),0 0 0 1px rgba(255,255,255,.07)}
+@media (hover:hover){.phone:hover{transform:rotate(-1.1deg) translateY(-4px)}}
+.tabs .tab.on{background:var(--brand);color:#06101f;box-shadow:0 10px 30px -14px rgba(74,139,255,.9)}
+
+/* paginas do app: mesma assinatura */
+.fx-btn-primary,.fx-btn-big{background:var(--brand);color:#06101f;box-shadow:0 14px 40px -18px rgba(74,139,255,.8)}
+.fx-btn-primary:hover,.fx-btn-big:hover{background:#6ba1ff}
+.fx-tag,.fx-pill{border-color:rgba(74,139,255,.35);color:#9dc0ff}
+.fx-link{color:#8fb8ff}
+.fx-card{transition:border-color .4s var(--ease),box-shadow .4s var(--ease)}
+.fx-card:hover{border-color:rgba(74,139,255,.35);box-shadow:var(--glow)}
+
+/* entrada: hero imediato, secoes conforme rola */
+@keyframes fxUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fxGlow{0%,100%{opacity:.75}50%{opacity:1}}
+.hero .pill,.hero h1,.hero .lead,.hero .cta-row{animation:fxUp .85s var(--ease) both}
+.hero h1{animation-delay:.06s}.hero .lead{animation-delay:.14s}.hero .cta-row{animation-delay:.2s}
+.hero-art{animation:fxUp 1s var(--ease) .1s both}
+.hero::before{animation:fxGlow 7s ease-in-out infinite}
+@supports (animation-timeline:view()){
+  .rv{animation:fxUp .9s var(--ease) both;animation-timeline:view();animation-range:entry 4% cover 30%}
+}
+
+/* botao flutuante: some do caminho do texto no celular */
+@media (max-width:720px){
+  html body .fx-wa-float{width:48px;height:48px;min-height:48px;padding:0;gap:0;font-size:0;
+    justify-content:center;right:12px;bottom:12px}
+  html body .fx-wa-float svg{width:22px;height:22px}
+}
