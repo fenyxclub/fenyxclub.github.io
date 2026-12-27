@@ -586,3 +586,27 @@ html{overflow-x:clip}
 .ms-item{display:flex;align-items:center;gap:10px}
 .ms-item-name{flex:1;min-width:0}
 .ms-item-meta{flex:0 0 auto;margin-left:auto;text-align:right;white-space:nowrap}
+
+/* ===== v8: tabela de precos "a partir de" ===== */
+.pr-grid{display:grid;grid-template-columns:1fr;border-top:1px solid var(--line)}
+@media (min-width:820px){.pr-grid{grid-template-columns:repeat(3,1fr)}}
+.pr{display:flex;flex-direction:column;gap:12px;padding:26px 0;border-bottom:1px solid var(--line)}
+.pr:last-child{border-bottom:0}
+@media (min-width:820px){
+  .pr{padding:30px 34px 8px 0;border-bottom:0}
+  .pr+.pr{padding-left:34px;border-left:1px solid var(--line)}
+}
+.pr-tag{font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#9dc0ff}
+.pr-lead{color:var(--ink-2);font-size:14px;line-height:1.55}
+.pr-list{list-style:none;margin:2px 0 0;padding:0}
+.pr-list li{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--line-2);font-size:14.5px}
+.pr-list li:first-child{border-top:0}
+.pr-list li span{color:var(--ink-2)}
+.pr-list li b{font-weight:600;color:#eaf1ff;white-space:nowrap;letter-spacing:-.015em}
+.pr-hot{position:relative}
+.pr-hot .pr-tag{color:var(--brand)}
+.pr-hot .pr-list li b{color:#cfe0ff}
+.pr-hot::after{content:"";position:absolute;left:0;right:0;top:-1px;height:1px;background:linear-gradient(90deg,var(--brand),rgba(74,139,255,0))}
+@media (min-width:820px){.pr-hot::after{left:34px;right:34px}}
+.pr-note{color:var(--ink-3);font-size:12.8px;line-height:1.65;max-width:64ch;margin-top:22px}
+@media (min-width:820px){.pr-note{margin-top:26px}}
