@@ -476,3 +476,17 @@ html{overflow-x:clip}
   html body .fx-wa-float{display:none!important}
   .hero-art img{width:min(88vw,440px)}
 }
+
+/* ===== v5: fenix integrada ao fundo e hero cabendo na tela ===== */
+.hero-art img{mix-blend-mode:screen;filter:contrast(1.06) saturate(1.1)}
+.hero-art::before{opacity:.9}
+@media (max-width:720px){
+  .hero .hero-grid{padding-top:84px;padding-bottom:18px;gap:6px}
+  .hero-art{min-height:0;margin:0}
+  .hero-art img{width:min(74vw,330px)}
+  .hero-art::before{width:min(86vw,420px);filter:blur(26px)}
+  .hero h1{font-size:clamp(30px,8.4vw,40px)}
+  .hero .lead{font-size:15px;line-height:1.55}
+  .hero .cta-row{margin-top:14px;gap:8px}
+  .hero{min-height:100svh;padding-bottom:8px}
+}
