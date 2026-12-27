@@ -582,3 +582,7 @@ html{overflow-x:clip}
 .scn-id{display:flex;flex-direction:column;gap:10px;align-items:stretch;height:auto}
 .scn-id>*{flex:0 0 auto}
 .card .scn.scn-id{padding-bottom:18px}
+.scn-menu-head{padding-right:96px}
+.ms-item{display:flex;align-items:center;gap:10px}
+.ms-item-name{flex:1;min-width:0}
+.ms-item-meta{flex:0 0 auto;margin-left:auto;text-align:right;white-space:nowrap}
