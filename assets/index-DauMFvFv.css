@@ -493,5 +493,7 @@ html{overflow-x:clip}
 
 /* ===== v6: fenix sem moldura, dissolvida no fundo ===== */
 .hero-art img{mix-blend-mode:screen;
-  -webkit-mask-image:radial-gradient(closest-side,#000 52%,rgba(0,0,0,.55) 74%,transparent 100%);
-  mask-image:radial-gradient(closest-side,#000 52%,rgba(0,0,0,.55) 74%,transparent 100%)}
+  -webkit-mask-image:radial-gradient(closest-side,#000 62%,rgba(0,0,0,.6) 82%,transparent 100%);
+  mask-image:radial-gradient(closest-side,#000 62%,rgba(0,0,0,.6) 82%,transparent 100%)}
+.hero-art{border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible}
+.hero-art::before{filter:blur(34px)}
