@@ -577,3 +577,5 @@ html{overflow-x:clip}
 .id-pal{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:100%}
 .id-pal i{width:100%;height:20px}
 .scn-id{width:100%}
+.id-pal{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;width:auto;margin:0 2px}
+.id-pal i{width:100%;height:18px;border-radius:6px}
