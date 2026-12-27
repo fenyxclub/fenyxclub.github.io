@@ -346,3 +346,8 @@ section.hero{padding-top:8px}
 /* cartões do app: botões lado a lado */
 .fx-card-foot{flex-direction:row}
 .fx-logo span{margin-left:.4em}
+
+/* o app React injeta o proprio CSS em runtime e vencia esta regra: especificidade maior */
+html body .fx-wa-float{background:var(--ink);color:#0a0a0b;border:1px solid rgba(255,255,255,.12);box-shadow:0 16px 40px -12px rgba(0,0,0,.85)}
+html body .fx-wa-float svg{color:#0a0a0b}
+html body .fx-wa-float:hover{background:#fff}
