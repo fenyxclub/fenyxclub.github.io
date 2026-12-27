@@ -370,11 +370,12 @@ html body .fx-wa-float:hover{background:#fff}
 em{color:#dbe7ff}
 
 /* profundidade no hero */
+html{overflow-x:clip}
 .hero{position:relative;isolation:isolate}
-.hero::before{content:"";position:absolute;z-index:-1;left:-10%;right:-10%;top:-30%;height:78%;
-  background:radial-gradient(48% 52% at 26% 22%,rgba(74,139,255,.40),transparent 72%),
-             radial-gradient(40% 46% at 78% 8%,rgba(24,80,200,.35),transparent 70%);
-  filter:blur(18px);pointer-events:none}
+.hero::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:-24%;height:82%;
+  background:radial-gradient(52% 56% at 28% 26%,rgba(74,139,255,.50),transparent 72%),
+             radial-gradient(44% 50% at 82% 6%,rgba(24,80,200,.42),transparent 70%);
+  filter:blur(16px);pointer-events:none}
 .hero-art .frame{border-color:rgba(74,139,255,.28);box-shadow:0 40px 100px -50px rgba(74,139,255,.8)}
 .hero-art img{filter:drop-shadow(0 24px 60px rgba(30,90,220,.45))}
 
