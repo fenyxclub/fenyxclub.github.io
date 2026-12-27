@@ -490,3 +490,8 @@ html{overflow-x:clip}
   .hero .cta-row{margin-top:14px;gap:8px}
   .hero{min-height:100svh;padding-bottom:8px}
 }
+
+/* ===== v6: fenix sem moldura, dissolvida no fundo ===== */
+.hero-art img{mix-blend-mode:screen;
+  -webkit-mask-image:radial-gradient(closest-side,#000 52%,rgba(0,0,0,.55) 74%,transparent 100%);
+  mask-image:radial-gradient(closest-side,#000 52%,rgba(0,0,0,.55) 74%,transparent 100%)}
