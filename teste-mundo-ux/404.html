@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151819">
+<meta name="robots" content="noindex,follow">
+<title>Página não encontrada | MUNDO</title>
+<meta name="description" content="O endereço que você abriu não existe no MUNDO. Volte para o início ou fale com a gente no WhatsApp.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  :root{
+    --mw-bg:#171b1c; --mw-panel:#232829; --mw-line:#3a4545;
+    --mw-ink:#f0f7f6; --mw-sub:#b9c6c3; --mw-teal:#80e4d1;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--mw-bg); color:var(--mw-ink);
+    font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color-scheme:dark; min-height:100svh; padding-top:72px;
+  }
+  a{color:var(--mw-teal)}
+  .wrap{width:min(1100px,100% - 40px);margin:0 auto}
+  .bar{
+    position:fixed;top:0;left:0;right:0;z-index:60;
+    background:rgba(23,27,28,.93);border-bottom:1px solid var(--mw-line);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  }
+  .bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:72px}
+  .brand{display:inline-flex;align-items:center;gap:9px;font-weight:750;letter-spacing:.19em;color:var(--mw-ink);text-decoration:none;white-space:nowrap}
+  .brand svg{width:30px;height:30px}
+  .barlink{color:var(--mw-sub);text-decoration:none;padding:12px 0 12px 10px;min-height:44px;display:inline-flex;align-items:center;font-size:.95rem}
+  .barlink b{color:var(--mw-teal);margin-left:.22em}
+  .nf{min-height:calc(100svh - 72px);display:flex;align-items:center;padding:40px 0 64px}
+  .kicker{display:block;color:var(--mw-teal);font-size:.73rem;letter-spacing:.135em;font-weight:750;margin:0 0 10px}
+  .code{font-size:clamp(3.6rem,16vw,7rem);font-weight:770;letter-spacing:-.05em;line-height:.9;margin:0;color:var(--mw-teal)}
+  h1{font-size:clamp(1.9rem,6.2vw,3rem);font-weight:770;letter-spacing:-.04em;line-height:1.08;margin:14px 0 12px}
+  p{margin:0 0 8px;color:var(--mw-sub);max-width:46ch}
+  .alt{font-size:.9rem;color:#8f9d99}
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .btn{
+    min-height:48px;padding:12px 18px;border-radius:8px;border:1px solid var(--mw-teal);
+    background:var(--mw-teal);color:#112121;font-weight:760;font-size:1rem;
+    text-decoration:none;display:inline-flex;align-items:center;line-height:1.25;
+    transition:transform .08s ease,filter .08s ease,background-color .15s ease;
+  }
+  .btn.lite{background:transparent;border-color:var(--mw-line);color:var(--mw-ink)}
+  .btn:active{transform:translateY(1px) scale(.985);filter:brightness(.94)}
+  .btn:focus-visible,.barlink:focus-visible{outline:2px solid var(--mw-teal);outline-offset:5px}
+  @media (max-width:600px){
+    body{padding-top:57px}
+    .bar .wrap{min-height:57px}
+    .wrap{width:calc(100% - 36px)}
+    .nf{min-height:calc(100svh - 57px);padding:28px 0 48px}
+    .actions .btn{flex:1 1 100%;justify-content:center}
+  }
+</style>
+</head>
+<body>
+  <div class="bar">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <svg aria-hidden="true" viewBox="0 0 64 64"><circle cx="32" cy="32" r="15" fill="currentColor"></circle><ellipse cx="32" cy="32" rx="28" ry="10.5" transform="rotate(-25 32 32)" fill="none" stroke="#80e4d1" stroke-width="3.5"></ellipse><circle cx="53" cy="23" r="4.5" fill="#80e4d1"></circle></svg>
+        MUNDO
+      </a>
+      <a class="barlink" href="/#servicos">Serviços <b aria-hidden="true">↘</b></a>
+    </div>
+  </div>
+
+  <main class="wrap nf">
+    <div>
+      <span class="kicker">ERRO 404</span>
+      <p class="code">404</p>
+      <h1>Essa página não existe.</h1>
+      <p>O endereço que você abriu não está aqui (ou mudou de lugar). Volte para o início ou fale com a gente no WhatsApp.</p>
+      <p class="alt">This page doesn't exist. · Esta página no existe.</p>
+      <div class="actions">
+        <a class="btn" href="/">Voltar para o início</a>
+        <a class="btn lite" href="/#servicos">Ver os serviços</a>
+        <a class="btn lite" href="https://wa.me/557184330669?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20MUNDO%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

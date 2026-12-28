@@ -1,0 +1,82 @@
+/* MUNDO - retorno no toque, estado de carregamento, menu fixo e validacao.
+   Arquivo novo: nao altera o style.css. Carregue depois dele. */
+
+/* 1. menu superior sempre visivel */
+#root .mw { padding-top: 72px; }
+.mw .mw-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 60;
+  width: auto;
+  max-width: none;
+  padding: 0 max(20px, calc((100vw - 1100px) / 2));
+  background: rgba(23, 27, 28, .93);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--mw-line);
+  box-shadow: 0 12px 30px -26px #000;
+}
+.mw-section h2, .mw-jump { scroll-margin-top: 84px; }
+
+/* 2. retorno visivel em qualquer toque */
+.mw button,
+.mw .mw-button,
+.mw .mw-lite,
+.mw .mw-buy,
+.mw .mw-small-button,
+.mw .mw-navlink,
+.mw a { transition: transform .08s ease, filter .08s ease, background-color .15s ease, border-color .15s ease; }
+.mw button:active,
+.mw .mw-button:active,
+.mw .mw-lite:active,
+.mw .mw-buy:active,
+.mw .mw-small-button:active,
+.mw .mw-navlink:active,
+.mw .mw-module-list button:active,
+.mw .mw-flow-controls button:active,
+.mw .mw-filters button:active,
+.mw a:active { transform: translateY(1px) scale(.985); filter: brightness(.94); }
+
+/* 3. estado de carregamento */
+.mw-fx-busy { position: relative; pointer-events: none; opacity: .85; }
+.mw-fx-busy::after {
+  content: "";
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  margin-left: 8px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  vertical-align: -2px;
+  animation: mwfx-spin .7s linear infinite;
+}
+@keyframes mwfx-spin { to { transform: rotate(360deg); } }
+html.mw-fx-loading::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  background: #80e4d1;
+  z-index: 999;
+  animation: mwfx-bar 1.2s ease-out forwards;
+}
+@keyframes mwfx-bar { from { width: 0; } to { width: 100%; } }
+
+/* 4. validacao imediata de campo */
+.mw-fx-invalid { border-color: #ff8a8a !important; box-shadow: 0 0 0 2px rgba(255, 138, 138, .16) !important; }
+.mw-fx-err { display: block; margin-top: 6px; font-size: .8rem; line-height: 1.4; color: #ffb3b3; }
+
+@media (max-width: 600px) {
+  #root .mw { padding-top: 57px; }
+  .mw-section h2, .mw-jump { scroll-margin-top: 70px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mw-fx-busy::after { animation-duration: 2.4s; }
+  html.mw-fx-loading::before { animation: none; width: 100%; }
+  .mw button:active, .mw a:active { transform: none; }
+}
